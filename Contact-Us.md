@@ -1,6 +1,8 @@
 **Contact Us**
-***
-/n
-Facebook:\n
-Twitter: \n
+***  
+
+Facebook:  
+
+Twitter:  
+
 Email: hello@wolfbeacon.com

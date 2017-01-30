@@ -10,6 +10,7 @@ In turn, the participating organizations are able to identify and bring in new d
 
 The GSoC programme has produced some amazing Open Source Student Developers across the years, giving them a great deal of respect from their peers and lots of credibility early on in their career often leading to them landing their dream jobs and internships.
 
+<hr>
 
 ## What is WolfBeacon? Who are you guys?
 
@@ -24,15 +25,31 @@ A few salient features (some current, others upcoming) are:
 * With WolfBeacon sponsored Hackathons, the process of organizing a Hackathon becomes super simple. Simply create your Hackathon and let us take care of registrations, organizations and streamlining the process.
 * Our Apps cater to all your needs and have all the tools you need as a Hackathon participant and a organiser. Whether you need help at a WolfBeacon sponsored Hackathon venue (support tickets) or need to send updates to all the folks (notifications), we have you covered at every step.
 
+<hr>
 
 ## Student Application Guidelines
 
+Thinking about contributing to WolfBeacon? That's great! We're always on the lookout for passionate students, developers, Hackathon Experts and Open-Source Ninjas. A few basic qualities we are looking for in potential GSoC students are:
+
+* Passionate about about our cause, e.i Hackathons, Hacking, FOSS and Community!
+* Take the time to *be detailed* an never leave any pixel untouched.
+* Be *self motivated* and take responsibility your own work.
+* Have *strong communication skills* and *good work ethic*.
+
+
+We're not looking for any sort of *contract* developers or folks who are in it for the short run. We're looking for long term developers who are as excited as we are about WolfBeacon. So keep that in mind before you submit a proposal. What's in it for you? We have our own set of exclusive perks.
+
+* Access to bleeding edge technologies. No, we mean it. We have a enviable set of sponsors who have been gracious enough to offer us their otherwise paid services. We have access to Bare Metal Container High Performance Hosting infrastructure ([Cycle.io](https://cycle.io)), separate authentication infrastructure [Auth0](https://auth0.com), a fully featured [jRebel](http://jrebel.com/) license just to name a few.
+
+* (Unlimited) AWS and Server credits, Free domains
+
+* Sponsored Opportunities to attend the best Hackathons across the planet. 
 
 #### How to Apply
 
 Interested in working with WolfBeacon?
 
-We are looking for the most passionate developers, Hackathon Experts or Open-Source Legends. If you have your own idea you want to implement express how passionate you are about it in the form!
+. If you have your own idea you want to implement express how passionate you are about it in the form!
 
 Fill out this form and we'll reach out to you as soon as possible!
 
@@ -40,11 +57,9 @@ Fill out this form and we'll reach out to you as soon as possible!
 
 If you are selected to participate with WolfBeacon for GSOC 2017 you can expect the following: \n
 
-* Take the time to **be detailed** and never leave any pixel untouched.
-* **Be challenged** with strong guidance from your mentors
-* Have **strong communication skills** and **good work ethic**
-* _but most importantly_ **Ask questions**!
 
+
+<hr>
 
 ## Projects
 
@@ -62,7 +77,6 @@ WolfBeacon's Analytics Platform will allow Hackathon Organizers to reach deeper 
 Use your front-end web development skills to take a mock-up into a full functioning application.
 Languages Required: HTML, CSS, JavaScript, Jquery, Git & GitHub. 
 Preferred Skills: React.js or Angular.js knowledge, AJAX.
-
 
 
 ### 2. WolfBeacon Backend Project

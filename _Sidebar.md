@@ -5,6 +5,8 @@
 
 [[GSoC Student Guide]]
 
+[[Contact]]
+
 # Project List 2017
 
 [[Analytics Project]]

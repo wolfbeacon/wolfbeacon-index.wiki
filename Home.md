@@ -5,7 +5,7 @@
 
 [[GSoC Student Guide]]
 
-[[Contact]]
+[[Contact Us]]
 
 # Project List 2017
 

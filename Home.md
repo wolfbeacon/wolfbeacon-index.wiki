@@ -1,1 +1,14 @@
-Welcome to the 0_Home wiki!
+# WolfBeacon GSOC 2017
+[[What is GSOC?]]
+
+[[WolfBeacon]]
+
+[[GSoC Student Guide]]
+
+[[Contact]]
+
+# Project List 2017
+
+[[Analytics Project]]
+
+[[Back-End Project]]

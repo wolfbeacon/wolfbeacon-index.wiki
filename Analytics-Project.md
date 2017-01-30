@@ -3,10 +3,10 @@ An integral part of every system in 2017 is the data you can extract from it and
 
 > Data really powers everything that we do  -Jeff Weiner, LinkedIn
 
-**Admin:** [Ralph Maamari](https://www.linkedin.com/in/ralphmaamari) \n
+**Admin:** [Ralph Maamari](https://www.linkedin.com/in/ralphmaamari) 
 **Mentors:** [Avikant](https://www.linkedin.com/in/avikantz) & [Akshay](https://www.linkedin.com/in/nairakshay)
 
 Use your front-end web development skills to take a mock-up into a full functioning application.
-Languages Required: HTML, CSS, JavaScript, Jquery, Git & GitHub. \n
+Languages Required: HTML, CSS, JavaScript, Jquery, Git & GitHub. 
 Preferred Skills: React.js or Angular.js knowledge, AJAX.
 

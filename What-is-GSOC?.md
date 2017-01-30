@@ -7,5 +7,4 @@ As a part of Google Summer of Code, student participants are paired with mentors
 In turn, participating organizations can train new developers who hopefully continue to implement new features to other open source software even after the program ends. Most importantly, both the mentor and the student usually learn a lot which leads both to become better developers and to grow the open-source community.
 
 The official GSoC 2016 homepage describes how it works and what it involves.
-
-The GSoC Wikipedia entry also includes some interesting background information.
+Learn more: https://summerofcode.withgoogle.com/

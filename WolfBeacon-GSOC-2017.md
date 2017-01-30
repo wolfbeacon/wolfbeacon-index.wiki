@@ -48,7 +48,7 @@ If you are selected to participate with WolfBeacon for GSOC 2017 you can expect 
 
 ## Projects
 
-1. WolfBeacon Analytics Project
+### 1. WolfBeacon Analytics Project
 
 The main objective of this project is to build a WolfBeacon's Analytics Platform. An integral part of every system in 2017 is the data you can extract from it and manipulate it so that you will be able to provide a better experience for everyone.
 

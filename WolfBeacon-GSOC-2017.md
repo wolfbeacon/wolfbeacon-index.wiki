@@ -1,4 +1,4 @@
-## What is GSoC, exactly?
+## What Exactly is GSoC?
 
 TLDR; it's where you spend your summer writing code for awesome open source projects sponsored by Google, making $$$$ and rep along the way. 
 
@@ -24,4 +24,22 @@ A few salient features (some current, others upcoming) are:
 * With WolfBeacon sponsored Hackathons, the process of organizing a Hackathon becomes super simple. Simply create your Hackathon and let us take care of registrations, organizations and streamlining the process.
 * Our Apps cater to all your needs and have all the tools you need as a Hackathon participant and a organiser. Whether you need help at a WolfBeacon sponsored Hackathon venue (support tickets) or need to send updates to all the folks (notifications), we have you covered at every step.
 
+## Student Application Guidelines
+
+#### How to Apply
+
+Interested in working with WolfBeacon?
+
+We are looking for the most passionate developers, Hackathon Experts or Open-Source Legends. If you have your own idea you want to implement express how passionate you are about it in the form!
+
+Fill out this form and we'll reach out to you as soon as possible!
+
+#### On being selected
+
+If you are selected to participate with WolfBeacon for GSOC 2017 you can expect the following: \n
+
+* Take the time to **be detailed** and never leave any pixel untouched.
+* **Be challenged** with strong guidance from your mentors
+* Have **strong communication skills** and **good work ethic**
+* _but most importantly_ **Ask questions**!
 

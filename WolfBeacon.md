@@ -1,6 +1,6 @@
-*[WolfBeacon](http://wolfbeacon.com) is the World's first Open Source Cross-Platform Hackathon Aggregation, Organization & Management Software. Built by Hackers, for Hackers*. With a team of talented university students and Open Source Ninjas from across the planet, WolfBeacon streamlines the process of searching for Hackathons and serves as an all-in-one package when it comes to building your own Hackathons.
+*[WolfBeacon](http://wolfbeacon.com) is the World's first Open Source Cross-Platform Hackathon Aggregation, Organization & Management Software. Built by Hackers, for Hackers*. WolfBeacon streamlines the process of searching for Hackathons and serves as an all-in-one package when it comes to building your own Hackathons.
 
-WolfBeacon was created to provide a seamless experience for both Hackathon Organizers and Hackers so that more developers can become interested in taking their theoretical skills and applying them outside of the classroom.
+Having been built by a diverse and passionate team of university students from across the planet, WolfBeacon aims to provide a seamless experience for both Hackathon Organizers and Hackers so that more developers can become interested in taking their theoretical skills and applying them outside of the classroom. *Awareness*, *Hacking* and *Community* are the pillars WolfBeacon is built on. 
 
 A few salient features (some current, others upcoming) are:
 

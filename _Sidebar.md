@@ -3,10 +3,10 @@
 
 [[WolfBeacon]]
 
+[[GSoC Student Guide]]
+
 # Project List 2017
 
 [[Analytics Project]]
 
 [[Back-End Project]]
-
-[[GSoC Student Guide]]

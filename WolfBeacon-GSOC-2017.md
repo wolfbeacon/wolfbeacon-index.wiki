@@ -1,4 +1,4 @@
-### What is GSoC?
+## What is GSoC, exactly?
 
 TLDR; it's where you spend your summer writing code for awesome open source projects sponsored by Google, making $$$$ and rep along the way. 
 
@@ -11,7 +11,7 @@ In turn, the participating organizations are able to identify and bring in new d
 The GSoC programme has produced some amazing Open Source Student Developers across the years, giving them a great deal of respect from their peers and lots of credibility early on in their career often leading to them landing their dream jobs and internships.
 
 
-### What is WolfBeacon?
+## What is WolfBeacon? Who are you guys?
 
 *[WolfBeacon](http://wolfbeacon.com) is the World's first Open Source Cross-Platform Hackathon Aggregation, Organization & Management Software. Built by Hackers, for Hackers*. WolfBeacon streamlines the process of searching for Hackathons and serves as an all-in-one package when it comes to building your own Hackathons.
 

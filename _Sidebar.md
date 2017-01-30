@@ -3,12 +3,6 @@
 
 [[WolfBeacon]]
 
-[[What to Expect]]
-
-[[How to Apply]]
-
-[[Contact Us]]
-
 # Project List 2017
 
 [[Analytics Project]]

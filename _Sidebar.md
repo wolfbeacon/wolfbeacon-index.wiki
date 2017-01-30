@@ -8,3 +8,5 @@
 [[Analytics Project]]
 
 [[Back-End Project]]
+
+[[GSoC Student Guide]]

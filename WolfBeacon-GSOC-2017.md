@@ -43,3 +43,14 @@ If you are selected to participate with WolfBeacon for GSOC 2017 you can expect 
 * Have **strong communication skills** and **good work ethic**
 * _but most importantly_ **Ask questions**!
 
+
+### Contact
+**We have a super quick response time on Facebook where our founder also monitors and replies to the messages!**
+***  
+
+Facebook:  
+
+Twitter:  
+
+Email: hello@wolfbeacon.com
+

@@ -1,13 +1,3 @@
-# WolfBeacon GSOC 2017
-
-* [[What is GSOC?]]
-* [[WolfBeacon]]
-* [[GSoC Student Guide]]
-* [[Analytics Project]]
-* [[Back-End Project]]
-* [[Contact Us]]
-
-
 ## What Exactly is GSoC?
 
 TLDR; it's where you spend your summer writing code for awesome open source projects sponsored by Google, making $$$$ and rep along the way. 

@@ -24,7 +24,9 @@ A few salient features (some current, others upcoming) are:
 * With WolfBeacon sponsored Hackathons, the process of organizing a Hackathon becomes super simple. Simply create your Hackathon and let us take care of registrations, organizations and streamlining the process.
 * Our Apps cater to all your needs and have all the tools you need as a Hackathon participant and a organiser. Whether you need help at a WolfBeacon sponsored Hackathon venue (support tickets) or need to send updates to all the folks (notifications), we have you covered at every step.
 
+
 ## Student Application Guidelines
+
 
 #### How to Apply
 
@@ -44,13 +46,10 @@ If you are selected to participate with WolfBeacon for GSOC 2017 you can expect 
 * _but most importantly_ **Ask questions**!
 
 
-### Contact
+## Contact
 **We have a super quick response time on Facebook where our founder also monitors and replies to the messages!**
 ***  
-
 Facebook:  
-
 Twitter:  
-
 Email: hello@wolfbeacon.com
 

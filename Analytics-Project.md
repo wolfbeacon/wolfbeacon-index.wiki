@@ -11,4 +11,3 @@ WolfBeacon's Analytics Platform will allow Hackathon Organizers to reach deeper 
 Use your front-end web development skills to take a mock-up into a full functioning application.
 Languages Required: HTML, CSS, JavaScript, Jquery, Git & GitHub. 
 Preferred Skills: React.js or Angular.js knowledge, AJAX.
-

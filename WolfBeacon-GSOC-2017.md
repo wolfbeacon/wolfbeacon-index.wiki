@@ -29,7 +29,7 @@ A few salient features (some current, others upcoming) are:
 
 ## Student Application Guidelines
 
-Thinking about contributing to WolfBeacon? That's great! We're always on the lookout for passionate students, developers, Hackathon Experts and Open-Source Ninjas. A few basic qualities we are looking for in potential GSoC students are:
+Wanna join us at WolfBeacon? That's great! We're always on the lookout for passionate students, developers, Hackathon Experts and Open-Source Ninjas. A few basic qualities we are looking for in potential GSoC students are:
 
 * Passionate about about our cause, e.i Hackathons, Hacking, FOSS and Community!
 * Take the time to *be detailed* and never leave any pixel untouched.
@@ -46,10 +46,10 @@ We're not looking for any sort of *contract developers* or folks who are in it f
 
 #### How to Apply
 
-Still reading and interested in working with WolfBeacon? Awesome! The basic process would be:
+The basic process would be:
 
 1. Introduce yourself in the Disqus section and present a short abstract of your interpretation of the project.
-2. Join the Slack channel (see the contact section) where you can discuss ideas with mentors, community members and other folks.
+2. Join the Gitter channel (see the contact section) where you can discuss ideas with mentors, community members and other folks.
 3. Start formalising the requirements, get specific and spec out a great proposal on [Google Docs](https://docs.google.com/document/u/0/?usp=mkt_docs)
 4. Paste a link to proposal in the Disqus section with comments/feedback enabled on your doc so you can get feedback. 
 
@@ -78,7 +78,7 @@ Preferred Skills: React.js or Angular.js knowledge, AJAX.
 
 ### 2. WolfBeacon Backend Project
 
-The main objective of this project is to build a WolfBeacon's Analytics Platform. An integral part of every system in 2017 is the data you can extract from it and manipulate it so that you will be able to provide a better experience for everyone.
+The main objective of this project is to build a WolfBeacon's Analytics Platform. An 
 
 WolfBeacon's Analytics Platform will allow Hackathon Organizers to reach deeper into the interactions and reviews of workshops/ events and the Hackathon itself. With a modern and clean UI paired with UX design strategies, the Analytics Platform will revolutionize the way Hackathons are organized and how feedback is responded to within the coming years.
 

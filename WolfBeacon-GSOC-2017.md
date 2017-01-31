@@ -90,7 +90,7 @@ The challenge is to apply solid software engineering principles and continue wor
 
 **Mentors:** Alex
 
-**Note:** The Backend project makes for a very challenging and demanding task since a strong familiarity with the current codebase and relevant technologies is required. We're on a tight deadline and since all the apps are dependent on the Backend, it's imperative that we get tested code into deployment ASAP. With that being said, we're looking forward to proposals from developers with a few solid years of experience and/or those who have already been contributing to WolfBeacon.
+**Note:** The Backend project makes for a rather challenging and demanding task since familiarity/experience with the current codebase and all the relevant technologies is a must. We're on a tight deadline and since all the apps are dependent on the Backend, it's imperative that we get tested code into deployment ASAP. With that being said, we're looking forward to proposals from developers with a few solid years of experience and/or those who have already been contributing to WolfBeacon.
 
 <hr>
 

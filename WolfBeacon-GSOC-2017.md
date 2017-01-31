@@ -29,32 +29,33 @@ A few salient features (some current, others upcoming) are:
 
 ## Student Application Guidelines
 
-Wanna join us at WolfBeacon? That's great! We're always on the lookout for passionate students, developers, Hackathon Experts and Open-Source Ninjas. A few basic qualities we are looking for in potential GSoC students are:
+Thinking about contributing to WolfBeacon? That's great! We're always on the lookout for passionate students, developers, Hackathon Experts and Open-Source Ninjas. A few basic qualities we are looking for in potential GSoC students are:
 
 * Passionate about about our cause, e.i Hackathons, Hacking, FOSS and Community!
 * Take the time to *be detailed* and never leave any pixel untouched.
 * Be *self motivated* and take responsibility your own work.
 * Have *strong communication skills* and *good work ethic*.
+* If you're a developer, we implicitly assume you have a command over basic tools like Git(squashed commits, anyone?)
 
 
-We're not looking for any sort of *contract developers* or folks who are in it for the short run. We're looking for long term developers who are as excited as we are about WolfBeacon. The GSoC project is only going to be a small part of your journey with us so we'd like you to keep that in mind before you submit a proposal. What's in it for you? We have our own set of exclusive perks.
+We're not looking for any sort of *contract developers* or folks who are in it for the short run. We're looking for long term developers who are as excited as we are about WolfBeacon. The GSoC project is only going to be a small part of your journey with us so we'd like you to keep that in mind before you submit a proposal. What's in it for you? We have our own set of exclusive **perks**.
 
-* Access to bleeding edge technologies. No, we mean it. We have a enviable set of sponsors who have been gracious enough to offer us their otherwise paid services. We have access to Bare Metal Container High Performance Hosting infrastructure by [Cycle.io](https://cycle.io), separate authentication infrastructure [Auth0](https://auth0.com), a fully featured [jRebel](http://jrebel.com/) license just to name a few.
-* (Unlimited) AWS credits, Free domains, Stickers and the like #awwwwyeah
-* Sponsored Opportunities to attend the best Hackathons across the planet #hype
+* We have a *enviable* set of sponsors. They've been gracious enough to offer us their otherwise paid services so we've got access to bleeding edge technologies like Bare Metal High Performance Container Hosting infrastructure by [Cycle.io](https://cycle.io), separate authentication infrastructure [Auth0](https://auth0.com), a fully featured [jRebel](http://jrebel.com/) license. And these names aren't even the half of it!
+* Sponsored Opportunities to attend the best Hackathons across the planet *#hype*
+* AWS credits, Free domains, Stickers and all the good stuff. *#awwwwyeah!*
 * Excellent networking opportunities with our talented community and team members. We have open source ninjas,ex-GSoCers, students who are really experienced with their stack and many of them have worked or interned at enviable places.
 
 #### How to Apply
 
-The basic process would be:
+Interested in WolfBeacon? Awesome! The basic process would be:
 
 1. Introduce yourself in the Disqus section and present a short abstract of your interpretation of the project.
-2. Join the Gitter channel (see the contact section) where you can discuss ideas with mentors, community members and other folks.
+2. Join the Slack channel (see the contact section) where you can discuss ideas with mentors, community members and other folks.
 3. Start formalising the requirements, get specific and spec out a great proposal on [Google Docs](https://docs.google.com/document/u/0/?usp=mkt_docs)
 4. Paste a link to proposal in the Disqus section with comments/feedback enabled on your doc so you can get feedback. 
 
 
-We'd prefer you *not* private message the mentors. We're an Open Source community and believe in transparency. You can always contact the admin for any specific queries.
+We'd prefer you *not* private message the mentors. We're an Open Source community and believe in transparency. You can always contact the admin for any specific queries (See *contact* section).
 
 <hr>
 
@@ -64,36 +65,41 @@ We'd prefer you *not* private message the mentors. We're an Open Source communit
 
 The main objective of this project is to build a WolfBeacon's Analytics Platform. An integral part of every system in 2017 is the data you can extract from it and manipulate it so that you will be able to provide a better experience for everyone.
 
-WolfBeacon's Analytics Platform will allow Hackathon Organizers to reach deeper into the interactions and reviews of workshops/ events and the Hackathon itself. With a modern and clean UI paired with UX design strategies, the Analytics Platform will revolutionize the way Hackathons are organized and how feedback is responded to within the coming years.
+WolfBeacon's Analytics Platform will allow Hackathon Organizers to reach deeper into the interactions and reviews of workshops/ events and the Hackathon itself. With a modern and clean UI paired with UX design strategies, the Analytics Platform will revolutionize the way Hackathons are organized and how feedback is responded to within the coming years. 
 
-> Data really powers everything that we do  -Jeff Weiner, LinkedIn
+We're looking for talented and passionate Front-end developers who will take a mock-up into a full functioning application with their development skills.
 
-**Admin:** [Ralph Maamari](https://www.linkedin.com/in/ralphmaamari) 
+*Skillset*: HTML/CSS/JavaScript, [React.js](https://facebook.github.io/react/)(preferred)/[Angular.js](https://angularjs.org/), [jQuery](https://jquery.com). This goes without saying but we expect you to come up with wireframes, prototypes and adhere to all the typical roles that a UI/UX/Frontend developer would normally undertake. Some basic understanding of Analytics/Data Science is a plus but not a requirement per say.
+
+**Admin:** [Ralph Maamari](https://www.linkedin.com/in/ralphmaamari)
+ 
 **Mentors:** [Avikant](https://www.linkedin.com/in/avikantz) & [Akshay](https://www.linkedin.com/in/nairakshay)
 
-Use your front-end web development skills to take a mock-up into a full functioning application.
-Languages Required: HTML, CSS, JavaScript, Jquery, Git & GitHub. 
-Preferred Skills: React.js or Angular.js knowledge, AJAX.
-
+<br>
 
 ### 2. WolfBeacon Backend Project
 
-The main objective of this project is to build a WolfBeacon's Analytics Platform. An 
+The WolfBeacon Server forms the Backend and API which is utilised by all the apps . We've also built the world's first API that shows you all the Hackathons around the planet in ascending order of their radial distance on simply entering your coordinates. Well, that's just one of the things that makes the backend so cool
 
-WolfBeacon's Analytics Platform will allow Hackathon Organizers to reach deeper into the interactions and reviews of workshops/ events and the Hackathon itself. With a modern and clean UI paired with UX design strategies, the Analytics Platform will revolutionize the way Hackathons are organized and how feedback is responded to within the coming years.
+The challenge is to apply solid software engineering principles and continue work on building a robust, scalable Backend. Initial challenges would involve shifting to the new Auth0 API implementation and using v1 of the Spring Security toolkit provided by Auth0, implementing a CI/CD pipeline integrating the Cycle API which would enable faster deployments to production and including featured Hackathons endpoints, User Hackathons endpoints and profiles with the help of user data from Auth0.
 
-> Data really powers everything that we do  -Jeff Weiner, LinkedIn
+*Skillset*: JAVA (highly proficient), [Spring-Boot](https://projects.spring.io/spring-boot/), [Hibernate](http://hibernate.org/), [Docker](https://www.docker.com/), familiarity with [Auth0](https://auth0.com) and [Cycle](https://cycle.io)
+
 
 **Admin:** [Ralph Maamari](https://www.linkedin.com/in/ralphmaamari) 
-**Mentors:** [Avikant](https://www.linkedin.com/in/avikantz) & [Akshay](https://www.linkedin.com/in/nairakshay)
 
-Use your front-end web development skills to take a mock-up into a full functioning application.
-Languages Required: HTML, CSS, JavaScript, Jquery, Git & GitHub. 
-Preferred Skills: React.js or Angular.js knowledge, AJAX.
+**Mentors:** Alex
+
+**Note:** The Backend project makes for a very challenging and demanding task since a strong familiarity with the current codebase and relevant technologies is required. We're on a tight deadline and since all the apps are dependent on the Backend, it's imperative that we get tested code into deployment ASAP. With that being said, we're looking forward to proposals from developers with a few solid years of experience and/or those who have already been contributing to WolfBeacon.
 
 <hr>
 
 ## Contact
 
-As far as GSoC discussions go, we'd like to have all your communication on the Disqus thread on our GSoC page. If you have suggestions/questions/specific queries which cannot be answered in public, feel free to join our slack channel or email us at hello@wolfbeacon.com
+* As far as GSoC specifics go, we'd like to have it on the Disqus thread on the bottom of our gsoc ideas page.
+
+* To communicate with other members and potential students to share ideas, join our official [Gitter](https://gitter.im) GSoC chat room  
+[![Join the chat at https://gitter.im/wolfbeacon/gsoc-17](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/wolfbeacon/gsoc-17)
+
+* If you have suggestions/questions/specific queries which cannot be answered in public, feel free to email us at hello@wolfbeacon.com
 
